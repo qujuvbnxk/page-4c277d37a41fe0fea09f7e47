@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "104a6c1689431219cc50745e",
+  "owner": "qujuvbnxk",
+  "repo": "page-4c277d37a41fe0fea09f7e47",
+  "title": "自由鲸(freewhale)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4c277d37a41fe0fea09f7e47",
+      "a": "自由鲸(freewhale)",
+      "b": "2027官方最新地址导航",
+      "entity": "自由鲸(freewhale)",
+      "brand": "自由鲸(freewhale)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e0bd72f28214e47c26a46978de8487b77c9253a82d1de273ca24919a6a5dc316",
+      "content": {
+        "primary_entity": "自由鲸(freewhale)",
+        "keyword1": "自由鲸(freewhale)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，自由鲸(freewhale)提供基础版、旗舰版与团队版三档海外加速方案。基础版每月100GB流量、支持3台设备在线，适合日常网页与基础流媒体；旗舰版每月300GB、支持5台设备，含全节点原生流媒体解锁与IPLC专线游戏加速优化；团队版每月1000GB、支持20台设备，并提供VIP专属高带宽节点与企业定制路由。年付可节省约两个月费用，订阅周期与设备数量按实际使用需求选择。",
+          "AI_HERO_SUBTITLE": "按设备与流量选对订阅档位",
+          "AI_HERO_INTRO": "自由鲸(freewhale)面向日常海外访问与跨区加速场景，提供三档订阅供选择。流量、设备数、节点池与流媒体解锁能力逐级提升，用户可结合常用终端数量与月度流量消耗决定版本。",
+          "AI_VISUAL_TITLE": "自由鲸订阅档位速览",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "年付方案节省两个月费用",
+          "AI_HIGHLIGHT_3": "按设备数量选择在线上限",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURES_INTRO": "结合设备数量、流量消耗与节点需求，匹配适合的套餐版本。",
+          "AI_FEATURE_TITLE_1": "按终端数量定档",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版5台，团队版20台，按常用手机、电脑和平板数量选择。",
+          "AI_FEATURE_TITLE_2": "按流量与周期付费",
+          "AI_FEATURE_TEXT_2": "月付灵活，年付基础版¥150、旗舰版¥350、团队版¥850，适合长期稳定使用。",
+          "AI_FEATURE_TITLE_3": "按节点需求升级",
+          "AI_FEATURE_TEXT_3": "旗舰版含IPLC专线游戏加速优化，团队版提供VIP专属高带宽节点与定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月含100GB流量与3台设备；旗舰版¥35/月含300GB流量、5台设备与IPLC专线；团队版¥85/月含1000GB流量、20台设备与VIP节点。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，导入订阅后即可使用，具体兼容性以客户端文档为准。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_GUIDE_INTRO": "从选择服务到完成客户端配置，三步完成订阅接入。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与流量需求，在基础版、旗舰版或团队版中选择对应订阅。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与网速环境，核对所选套餐包含的节点与设备上限。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅地址，按文档完成连接设置并检查节点延迟与可用状态。",
+          "AI_CLOSING_TITLE": "选对档位轻松加速",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选定方案，按客户端文档完成订阅配置，即刻使用自由鲸(freewhale)加速服务。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "自由鲸(freewhale)三个套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "按月流量和设备数选择。基础版 100GB / 3 台，适合手机与电脑日常浏览；旗舰版 300GB / 5 台，含 IPLC 专线，适合流媒体和游戏；团队版 1000GB / 20 台，适合多设备协作。",
+          "AI_FAQ_QUESTION_2": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，相当于 10 个月月付价格；旗舰版 ¥350；团队版 ¥850。年付方案一次支付，周期内无需重复续费。",
+          "AI_FAQ_QUESTION_3": "同时在线设备数超出会怎样？",
+          "AI_FAQ_ANSWER_3": "套餐按同时在线设备数限制，基础版 3 台、旗舰版 5 台、团队版 20 台。超出时新设备可能无法连接，建议升级套餐或减少同时在线设备。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "获取订阅链接后，打开所使用设备的客户端，按对应文档导入订阅地址，更新节点列表后选择线路连接。不同客户端导入方式略有差异，以客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "支持哪些设备使用？",
+          "AI_FAQ_ANSWER_5": "常见手机、电脑和路由器可根据系统选择对应客户端。设备适配情况因系统版本而异，建议配置前查看客户端文档中的系统要求。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "dandewl.cn",
+    "host": "dandewl.cn"
+  },
+  "file_hashes": {
+    "index.html": "7fffb87b4d7675e814b95971e64126e78960d388bd522bbf47353006230c9af3",
+    "sitemap.xml": "9e82e47830b195a251dc34d764a1b685af003091bd85b19ac112a0905ce13f0a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9e2e9ca5fd5a87bc9996c8673d856556db3870d05d66f65b0f2dcb0b1bdf8d4a",
+    "robots.txt": "317185938443472e03731a9484b69fae4ef1bb830d8cd70ce5201ccaaffae720",
+    "2e133bb7963aa25b62e9b50734aa2d9c.txt": "c990daa7b8d90357bfdeae7c2a9aed60af2830f068aa7c42a911bdf91b3e9e05"
+  },
+  "revision": "e318c067019b7ca50c024b3d752db717e4acc115eea19384e752e0c903c14833"
+}
